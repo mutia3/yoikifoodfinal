@@ -1,0 +1,8 @@
+
+{
+  "name": "Yoiki Food Finance Manager",
+  "description": "Comprehensive financial and operational management system for Yoiki Food outlets, featuring role-based access for owners and employees, stock tracking, automated payroll, and AI-driven insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
